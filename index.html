@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Percentage Calculator</h1>
+    <script>
+       let obtained = 1041 ;
+       let total = 1100 ;
+         
+       if (total === 0 ) {
+        console.log ("total marks cannot be zero") ;
+       } else {
+        percentage = (obtained/total)*100
+        let grade = "" ;
+         
+        if (percentage >= 90); {
+          grade "A+" ;
+        } else if (percentage >=80); {
+           grade "A" ;
+        } else if (percentage >= 70); {
+            grade = "B+" ;
+        } else if (percentage >= 60); {
+            grade "B"
+        }
+
+        console.log("📊 Percentage: " + percentage.toFixed(2) + "%");
+            console.log("🎯 Grade: " + grade);
+
+
+       }
+
+
+
+    </script>
+</body>
+</html>
